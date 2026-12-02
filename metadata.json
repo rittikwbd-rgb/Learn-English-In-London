@@ -1,0 +1,6 @@
+{
+  "name": "Learn English in London",
+  "description": "Independent English language education and training institute in Central London offering General English, Private Tuition, Group Classes, Business English, and Corporate Training.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

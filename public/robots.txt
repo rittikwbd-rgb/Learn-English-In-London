@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Replace with your verified production domain prior to launch
+Sitemap: https://www.example-learnenglishinlondon.co.uk/sitemap.xml
